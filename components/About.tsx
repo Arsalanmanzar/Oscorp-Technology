@@ -45,10 +45,12 @@ export const About: React.FC = () => {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-gray-600 text-lg max-w-3xl mx-auto leading-relaxed"
         >
+          Recognized as the{' '}
+          <span className="font-semibold text-oscorp-secondary">best HVAC training institute in Jamshedpur</span>,{' '}
           <span className="font-semibold text-oscorp-secondary">Oscorp Technology</span> provides elite training across{' '}
-          <span className="font-bold text-oscorp-secondary">industrial, technical, and safety</span> disciplines.
-          Our success in producing industry-ready graduates is powered by our teaching philosophy known
-          as "The <span className="font-semibold text-oscorp-secondary">Oscorp</span> Way" — where hands-on practice meets global certification.
+          <span className="font-bold text-oscorp-secondary">HVAC, industrial, technical, and safety</span> disciplines.
+          Based in Jamshedpur, Jharkhand, our hands-on labs train students on real chillers, air conditioning systems,
+          and industrial equipment — preparing graduates for high-paying jobs in India and across the Gulf.
         </motion.p>
       </div>
 

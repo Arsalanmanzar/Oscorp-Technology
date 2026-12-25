@@ -27,7 +27,7 @@ export const CoursesHero: React.FC = () => {
         </h1>
         
         <p className="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10">
-          From HVAC and heavy machinery to precision safety protocols, our courses are engineered to prepare you for high-demand Gulf and global industrial careers.
+          From HVAC and heavy machinery to precision safety protocols, our Jamshedpur-based courses are engineered to prepare you for high-demand Gulf and global industrial careers.
         </p>
 
         <div className="flex flex-col sm:flex-row justify-center gap-4">

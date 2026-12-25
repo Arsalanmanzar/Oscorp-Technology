@@ -15,7 +15,7 @@ export const Footer: React.FC = () => {
               <span className="text-2xl font-bold tracking-tight">OSCORP</span>
             </Link>
             <p className="text-gray-400 max-w-sm mb-6">
-              Empowering the next generation of technologists with cutting-edge curriculum and world-class mentorship.
+              The best HVAC &amp; technical training institute in Jamshedpur, Jharkhand — empowering students with hands-on skills for top Gulf and Indian careers.
             </p>
             <div className="flex gap-4">
               <a href="#" className="text-gray-400 hover:text-oscorp-accent transition-colors"><Twitter size={20} /></a>

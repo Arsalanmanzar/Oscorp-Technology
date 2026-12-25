@@ -66,11 +66,11 @@ function breadcrumb(items: { name: string; path: string }[]) {
 export const ROUTES_SEO: Record<string, RouteSEO> = {
   '/': {
     path: '/',
-    title: 'Oscorp Technology | HVAC & Technical Training for Gulf Jobs | Jamshedpur',
+    title: 'Oscorp Technology | Best HVAC Training Institute in Jamshedpur for Gulf Jobs',
     description:
-      'Launch your Gulf career with Oscorp Technology in Jamshedpur. Industry-certified HVAC training, AC Technician, Safety Officer (NEBOSH, OSHA, IOSH), Welding, QA/QC, and Heavy Equipment courses with placement support across Dubai, UAE, Saudi Arabia & Qatar.',
+      'Oscorp Technology is the best HVAC training institute in Jamshedpur, Jharkhand. Get hands-on HVAC, AC Technician, Safety Officer (NEBOSH, OSHA, IOSH), Welding, QA/QC & Heavy Equipment training with placement support for Dubai, UAE, Saudi Arabia & Qatar.',
     keywords:
-      'HVAC training institute Jamshedpur, HVAC course for Gulf jobs, Gulf job technical training, Oscorp Technology, HVAC technician course India, AC and HVAC training Jharkhand, Gulf placement institute, Dubai Saudi Qatar HVAC jobs, safety officer course Gulf, NEBOSH IGC, OSHA 30, IOSH MS, welding training Gulf, forklift operator course, QA QC NDT Level II',
+      'best HVAC training institute in Jamshedpur, HVAC training institute Jamshedpur, HVAC course Jamshedpur, HVAC course for Gulf jobs, Gulf job technical training, Oscorp Technology Jamshedpur, AC and HVAC training Jharkhand, technical institute Jamshedpur, Gulf placement institute, Dubai Saudi Qatar HVAC jobs, safety officer course Jamshedpur, NEBOSH IGC Jamshedpur, welding training Jamshedpur, forklift operator course Jamshedpur, QA QC NDT Level II',
     ogType: 'website',
     changefreq: 'weekly',
     priority: '1.0',
@@ -107,7 +107,7 @@ export const ROUTES_SEO: Record<string, RouteSEO> = {
     description:
       'Explore 25+ Gulf-recognized courses at Oscorp Technology: HVAC & AC Technician training, Industrial Safety (NEBOSH, OSHA, IOSH), BMS, Electrician, Land Surveyor, QA/QC, NDT Level II, Arc/TIG/MIG/6G Welding, and Forklift/JCB/Crane operation.',
     keywords:
-      'HVAC course Jamshedpur, HVAC technician training, AC technician course, Gulf job oriented courses, HVAC jobs in Gulf, safety officer course Gulf, NEBOSH, OSHA, IOSH, BMS technician, electrician course, land surveyor, CCTV technician, mechanical QA QC, NDT Level II, arc welding, TIG welding, MIG welding, 6G welding, forklift training, JCB course, excavator training, mobile crane operator',
+      'best HVAC training institute in Jamshedpur, HVAC course Jamshedpur, HVAC technician training Jharkhand, AC technician course Jamshedpur, Gulf job oriented courses, HVAC jobs in Gulf, safety officer course Jamshedpur, NEBOSH, OSHA, IOSH, BMS technician, electrician course, land surveyor, CCTV technician, mechanical QA QC, NDT Level II, arc welding, TIG welding, MIG welding, 6G welding, forklift training, JCB course, excavator training, mobile crane operator',
     ogType: 'website',
     changefreq: 'weekly',
     priority: '0.9',
