@@ -173,9 +173,9 @@ export const Hero: React.FC = () => {
               animate={isInView ? 'visible' : 'hidden'}
               className="text-lg md:text-xl text-white/70 max-w-2xl leading-relaxed mb-8"
             >
-              Master Industrial Skills. Earn Global Certifications. Launch Your Career.
-              Oscorp Technology provides elite technical education across Safety, HVAC,
-              Welding, QA/QC, and Heavy Equipment Operations.
+              Master HVAC &amp; Industrial Skills. Earn Global Certifications. Launch Your Gulf Career.
+              Oscorp Technology provides elite technical education across HVAC, Safety,
+              Welding, QA/QC, and Heavy Equipment Operations for jobs in Dubai, Saudi Arabia, Qatar &amp; India.
             </motion.p>
 
             {/* Buttons */}

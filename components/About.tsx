@@ -69,7 +69,7 @@ export const About: React.FC = () => {
               <div className="relative overflow-hidden rounded-lg shadow-xl">
                 <img
                   src="/Environment/Group Photo.jpeg"
-                  alt="Hands-on Training"
+                  alt="Students in hands-on technical training at Oscorp Technology"
                   className="w-full h-[400px] object-cover"
                 />
               </div>
@@ -140,7 +140,7 @@ export const About: React.FC = () => {
               <div className="relative overflow-hidden rounded-lg shadow-xl">
                 <img
                   src="/Environment/Team Work.jpeg"
-                  alt="Career Placement Support"
+                  alt="Oscorp Technology students collaborating for career placement support"
                   className="w-full h-[400px] object-cover"
                 />
               </div>

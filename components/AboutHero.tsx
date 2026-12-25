@@ -19,7 +19,7 @@ export const AboutHero: React.FC = () => {
                     <div className="relative aspect-[3/4] max-w-md mx-auto md:mr-auto rounded-lg overflow-hidden border border-white/10 shadow-2xl group">
                         <img
                             src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80"
-                            alt="Norman Osborn"
+                            alt="Yusuf Khan, Founder & CEO of Oscorp Technology"
                             className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />

@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
-import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
+import { getRouteSEO, SITE_URL } from './seo';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { AboutHero } from './components/AboutHero';
@@ -38,6 +39,34 @@ const ScrollToTop = () => {
       window.scrollTo(0, 0);
     }
   }, [pathname, hash]);
+
+  return null;
+};
+
+const SEOUpdater = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    const seo = getRouteSEO(pathname);
+    document.title = seo.title;
+
+    const setMeta = (selector: string, attr: string, value: string) => {
+      let el = document.querySelector(selector);
+      if (el) {
+        el.setAttribute(attr, value);
+      }
+    };
+
+    const canonicalUrl = `${SITE_URL}${seo.path === '/' ? '/' : seo.path}`;
+    setMeta('meta[name="description"]', 'content', seo.description);
+    setMeta('meta[name="keywords"]', 'content', seo.keywords);
+    setMeta('link[rel="canonical"]', 'href', canonicalUrl);
+    setMeta('meta[property="og:title"]', 'content', seo.title);
+    setMeta('meta[property="og:description"]', 'content', seo.description);
+    setMeta('meta[property="og:url"]', 'content', canonicalUrl);
+    setMeta('meta[name="twitter:title"]', 'content', seo.title);
+    setMeta('meta[name="twitter:description"]', 'content', seo.description);
+  }, [pathname]);
 
   return null;
 };
@@ -115,23 +144,31 @@ const AnimatedRoutes = () => {
         <Route path="/courses" element={<CoursesPage />} />
         <Route path="/stories" element={<StoriesPage />} />
         <Route path="/contact" element={<ContactPage />} />
+        <Route path="*" element={<HomePage />} />
       </Routes>
     </AnimatePresence>
   );
 };
 
+export const AppLayout: React.FC = () => (
+  <>
+    <ScrollToTop />
+    <SEOUpdater />
+    <div className="min-h-screen bg-oscorp-primary font-sans selection:bg-oscorp-accent selection:text-oscorp-secondary flex flex-col">
+      <Navbar />
+      <main className="flex-grow">
+        <AnimatedRoutes />
+      </main>
+      <Footer />
+    </div>
+  </>
+);
+
 const App: React.FC = () => {
   return (
-    <HashRouter>
-      <ScrollToTop />
-      <div className="min-h-screen bg-oscorp-primary font-sans selection:bg-oscorp-accent selection:text-oscorp-secondary flex flex-col">
-        <Navbar />
-        <main className="flex-grow">
-          <AnimatedRoutes />
-        </main>
-        <Footer />
-      </div>
-    </HashRouter>
+    <BrowserRouter>
+      <AppLayout />
+    </BrowserRouter>
   );
 };
 

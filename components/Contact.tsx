@@ -7,7 +7,7 @@ export const Contact: React.FC = () => {
     <section id="contact" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16">
         <div>
-          <h2 className="text-4xl font-bold text-oscorp-secondary mb-6">Start Your Journey</h2>
+          <h1 className="text-4xl font-bold text-oscorp-secondary mb-6">Start Your Journey</h1>
           <p className="text-gray-600 mb-10">
             Have questions about admissions, scholarships, or campus life? Our team is ready to help you navigate your future.
           </p>
