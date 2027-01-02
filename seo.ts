@@ -9,7 +9,7 @@ export interface RouteSEO {
   jsonLd: Record<string, unknown>[];
 }
 
-export const SITE_URL = 'https://oscorptechnology.in';
+export const SITE_URL = 'https://www.oscorptechnology.in';
 export const SITE_NAME = 'Oscorp Technology';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/Environment/Group%20Photo.jpeg`;
 
