@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, Cpu } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { NAV_LINKS } from '../constants';
@@ -62,9 +62,13 @@ export const Navbar: React.FC = () => {
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-2 group">
-          <div className="bg-oscorp-accent text-white p-2 rounded group-hover:bg-white group-hover:text-oscorp-navy transition-colors duration-300">
-            <Cpu size={24} />
+        <Link to="/" className="flex items-center gap-2.5 group">
+          <div className="bg-white p-1 rounded-lg shadow-sm group-hover:scale-105 transition-transform duration-300">
+            <img
+              src="/logo.png"
+              alt="Oscorp Technology logo"
+              className="w-8 h-8 object-contain"
+            />
           </div>
           <span className="text-xl font-bold tracking-tight text-white">
             OSCORP<span className="font-light text-oscorp-accent">TECH</span>

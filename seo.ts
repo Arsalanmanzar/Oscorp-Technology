@@ -36,6 +36,7 @@ const ORGANIZATION_SCHEMA = {
     addressCountry: 'IN',
   },
   areaServed: ['IN', 'AE', 'SA', 'QA', 'OM', 'KW'],
+  logo: `${SITE_URL}/logo.png`,
   image: DEFAULT_OG_IMAGE,
 };
 
